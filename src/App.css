@@ -237,14 +237,82 @@ p {
   opacity: 0.8;
 }
 
+/* title */
+.app-title {
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+
+  margin-bottom: 5px;
+
+  background: linear-gradient(90deg, #fff, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: fadeIn 0.8s ease;
+}
+
+.app-subtitle {
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 18px;
+}
+
 /* RESPONSIVE */
 @media (max-width: 420px) {
+
+  body {
+    padding: 10px;
+  }
+
   .card {
-    width: 90%;
-    padding: 20px;
+    width: 95%;
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .app-title {
+    font-size: 22px;
+  }
+
+  .app-subtitle {
+    font-size: 12px;
+  }
+
+  .search {
+    gap: 8px;
+  }
+
+  .search-bar {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .search-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .search-btn svg {
+    width: 18px;
+    height: 18px;
   }
 
   .temp {
-    font-size: 44px;
+    font-size: 42px;
+  }
+
+  .icon {
+    width: 55px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .humidity,
+  .wind {
+    font-size: 13px;
   }
 }

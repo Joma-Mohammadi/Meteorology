@@ -1,5 +1,38 @@
 # React + Vite
 
+
+
+# 🌦️ Weather App (React + OpenWeather API)
+
+A modern and responsive Weather Application built with **React.js** and **CSS**, using the **OpenWeather API** to display real-time weather information for any city worldwide.
+
+---
+
+## 🚀 Live Features
+
+- 🌍 Search weather by city name  
+- 🌡️ Real-time temperature display  
+- 💧 Humidity information  
+- 🌬️ Wind speed details  
+- 🌤️ Dynamic weather icons  
+- ⚡ Loading state for better UX  
+- ❌ Error handling for invalid cities  
+- 📱 Fully responsive design  
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js (Vite)
+- JavaScript (ES6+)
+- CSS3 (Glassmorphism UI)
+- OpenWeather API
+
+---
+
+Example:
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

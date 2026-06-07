@@ -45,7 +45,8 @@ function App() {
 
   return (
     <div className="card">
-
+       <h1 className="app-title">🌦️ Weather App</h1>
+<p className="app-subtitle">Check real-time weather anywhere</p>
 
       <div className="search">
         <input
